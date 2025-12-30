@@ -1,0 +1,13 @@
+numpy>=1.21.0
+matplotlib>=3.5.0
+tqdm>=4.62.0
+
+# GPU acceleration (optional)
+# Install one of the following based on your CUDA version:
+# cupy-cuda11x  # For CUDA 11.x
+# cupy-cuda12x  # For CUDA 12.x
+# cupy-rocm-5-0  # For AMD ROCm
+
+# To install with GPU support:
+# pip install -r requirements.txt
+# pip install cupy-cuda11x  # or cupy-cuda12x
